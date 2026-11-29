@@ -41,4 +41,14 @@ main { margin: 1rem 0; }
 .topic { border: 1px solid var(--accent); padding: 0.65rem 0.8rem; }
 .topic h3, .topic p { margin: 0 0 0.3rem; }
 
+.guide-art img { display: block; max-width: 100%; height: auto; }
+.table-wrap { overflow-x: auto; margin-bottom: 1rem; }
+.game-table { width: 100%; border-collapse: collapse; }
+.game-table caption { text-align: left; font-weight: bold; margin-bottom: 0.35rem; }
+.game-table th, .game-table td {
+  border: 1px solid var(--accent); padding: 0.5rem;
+  text-align: left; vertical-align: top;
+}
+.game-table thead { background-color: var(--secondary); }
+
 footer { border-top: 1px solid var(--primary); padding: 0.3rem 0; }
