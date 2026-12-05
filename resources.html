@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Look up common old-school roleplaying terms, find free rules and guides, or try the Old-School Adventures feedback form.">
+  <meta name="keywords" content="OSR glossary, free tabletop RPG rules, polyhedral dice">
+  <title>Glossary and Resources | Old-School Adventures</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="feedback.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header>
+    <h1>Old-School Adventures</h1>
+    <p>A Guide to Classic Tabletop Roleplaying</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="basics.html">What Is Old-School Roleplaying?</a>
+    <a href="games.html">Choose Your First Game</a>
+    <a href="adventure.html">Your First Adventure</a>
+    <a href="resources.html" aria-current="page">Glossary and Resources</a>
+  </nav>
+
+  <main id="content" tabindex="-1">
+    <h2>Glossary and Resources</h2>
+    <p>Keep this page handy while you read a ruleset or prepare for your first session. The terms below are a good place to start.</p>
+
+    <div class="columns">
+      <section aria-labelledby="glossary">
+        <h3 id="glossary">Glossary</h3>
+        <dl class="glossary">
+          <dt>OSR</dt>
+          <dd>Old School Renaissance, a community and style of play inspired by early tabletop roleplaying games.</dd>
+          <dt>Referee</dt>
+          <dd>The person who describes the world, plays its inhabitants, and decides how to resolve players’ actions.</dd>
+          <dt>Player character (PC)</dt>
+          <dd>A character whose choices are made by one of the players.</dd>
+          <dt>Nonplayer character (NPC)</dt>
+          <dd>A character played by the referee, such as the guide who asks the party to search the tower.</dd>
+          <dt>Polyhedral dice</dt>
+          <dd>Dice with different numbers of faces. A d20 has twenty sides, and 2d6 means rolling two six-sided dice and adding the results.</dd>
+        </dl>
+      </section>
+      <figure class="home-art guide-art dice-guide">
+        <img src="images/polyhedral-dice.png" width="320" height="162"
+             alt="Illustrations of seven roleplaying dice showing their different shapes and faces">
+        <figcaption><a href="https://openclipart.org/detail/172618/rpg-dice">Dice illustrations by jpneok</a></figcaption>
+      </figure>
+    </div>
+
+    <div class="columns">
+      <section aria-labelledby="reading">
+        <h3 id="reading">Free reading and rules</h3>
+        <ul>
+          <li><a href="https://www.osr.camp/principia-apocrypha">Principia Apocrypha</a> offers advice for players and referees on old-school play.</li>
+          <li><a href="https://www.basicfantasy.org/downloads.html">Basic Fantasy RPG downloads</a> includes the core rules and adventures.</li>
+          <li><a href="https://oldschoolessentials.necroticgnome.com/rules/doku.php?id=start">Old-School Essentials Online Rules Reference</a> lets you browse the game’s core rules.</li>
+          <li><a href="https://osricrpg.com/">OSRIC project site</a> is a starting point for first-edition-style play.</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="feedback-heading">
+        <h3 id="feedback-heading">Feedback</h3>
+        <p id="feedback-note">This class project form is a demonstration. Entries stay on this page and are never sent or saved. For a real message, <a href="mailto:wrbaile1@asu.edu">email William Bailey</a>.</p>
+
+        <form id="feedback" class="feedback" action="#" aria-describedby="feedback-note">
+          <div>
+            <label for="visitor-name">Name</label>
+            <input id="visitor-name" name="visitor-name" type="text" autocomplete="off">
+          </div>
+          <div>
+            <label for="gaming-experience">Gaming experience</label>
+            <select id="gaming-experience" name="gaming-experience">
+              <option value="">Choose one</option>
+              <option value="new">New player</option>
+              <option value="returning">Returning player</option>
+              <option value="current">Currently playing</option>
+            </select>
+          </div>
+          <div>
+            <label for="play-preference">Preferred way to play</label>
+            <select id="play-preference" name="play-preference">
+              <option value="">Choose one</option>
+              <option value="in-person">In person</option>
+              <option value="online">Online</option>
+              <option value="either">Either</option>
+            </select>
+          </div>
+          <div>
+            <label for="comments">Questions or comments (required)</label>
+            <textarea id="comments" name="comments" rows="4" required></textarea>
+          </div>
+          <button type="submit" disabled>Submit feedback demo</button>
+          <output id="feedback-status" role="status"></output>
+          <noscript><p>Enable JavaScript to try the feedback demo.</p></noscript>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 William Bailey</p>
+  </footer>
+</body>
+</html>
